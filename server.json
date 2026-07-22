@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.protonote/protonote",
+  "title": "ProtoNote",
+  "description": "Share prototypes for team review: publish HTML, reviewers pin notes, pull feedback back to apply.",
+  "version": "1.1.0",
+  "websiteUrl": "https://protonote.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://protonote.io/api/mcp"
+    }
+  ]
+}
